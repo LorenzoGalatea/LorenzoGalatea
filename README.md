@@ -6,9 +6,9 @@ I'm an **embedded software engineer** based in Milan, Italy, with an MSc in Comp
 [![Connect on LinkedIn](https://img.shields.io/badge/Connect-LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/lorenzo-galatea)
 [![Email Lorenzo](https://img.shields.io/badge/Contact-Email-B33428?style=flat-square)](mailto:lorenzogalatea@gmail.com)
 
-## Firmware experience
+## Embedded experience
 
-**Firmware Engineer Intern · STMicroelectronics**  
+**Embedded software Engineer Intern · STMicroelectronics**  
 *March–December 2026*
 
 - Developed firmware in **embedded C** on **Stellar SR6 multicore automotive microcontrollers** running **FreeRTOS**.
