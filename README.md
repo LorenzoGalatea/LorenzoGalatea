@@ -38,6 +38,16 @@ I built an animated pixel art aquarium on a Raspberry Pi Pico with an ILI9225 TF
 
 ### University projects · Politecnico di Milano
 
+#### [Artificial Neural Networks and Deep Learning](https://github.com/LorenzoGalatea/AN2DL-2024-2025) · Academic year 2024–2025
+
+![Python](https://img.shields.io/badge/Python-326998?style=flat-square)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-B34A08?style=flat-square)
+![Keras](https://img.shields.io/badge/Keras-B91C30?style=flat-square)
+
+**What we built.** In a team of four, we trained ConvNeXtSmall to classify eight types of blood cells and a U-Net to label terrain in images of Mars pixel by pixel.
+
+**What I learned.** I compared optimizers to see how they affected training convergence. For the segmentation task, I inspected images and masks to identify and remove outliers before training.
+
 #### [Codex Naturalis](https://github.com/LorenzoGalatea/ing-sw-2024-quattrone-galatea-lamperti-lodetti) · 2024
 
 ![Java](https://img.shields.io/badge/Java-985500?style=flat-square)
