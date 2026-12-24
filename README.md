@@ -44,7 +44,7 @@ I built an animated pixel art aquarium on a Raspberry Pi Pico with an ILI9225 TF
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-B34A08?style=flat-square)
 ![Keras](https://img.shields.io/badge/Keras-B91C30?style=flat-square)
 
-**What we built.** In a team of four, we trained ConvNeXtSmall to classify eight types of blood cells and a U-Net to label terrain in images of Mars pixel by pixel.
+**What we built.** Our team of four trained ConvNeXtSmall for [blood cell classification](https://github.com/LorenzoGalatea/AN2DL-2024-2025/blob/main/classification/classification.ipynb) across eight cell types. We also compared U-Net variants for [semantic segmentation of Martian terrain](https://github.com/LorenzoGalatea/AN2DL-2024-2025/tree/main/segmentation), assigning one of five labels to each pixel.
 
 **What I learned.** I compared optimizers to see how they affected training convergence. For the segmentation task, I inspected images and masks to identify and remove outliers before training.
 
