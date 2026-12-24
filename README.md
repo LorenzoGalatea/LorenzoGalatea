@@ -28,7 +28,7 @@ I'm an **embedded software engineer** based in Milan, Italy, with an MSc in Comp
 
 I built a Rust application for Ubuntu that blocks websites and manages distracting apps with daily limits, scheduled breaks, and timed unlocks.
 
-#### [Underwater World](https://github.com/LorenzoGalatea/Raspberry-Pi-Rp-2040-illi9225-display-Animated-landscape) · November 2025
+#### [Underwater World](https://github.com/LorenzoGalatea/Raspberry-Pi-Rp-2040-illi9225-display-Animated-landscape) · April 2026
 
 ![MicroPython](https://img.shields.io/badge/MicroPython-276894?style=flat-square)
 ![RP2040](https://img.shields.io/badge/RP2040-AA1D52?style=flat-square)
@@ -37,16 +37,6 @@ I built a Rust application for Ubuntu that blocks websites and manages distracti
 I built an animated pixel art aquarium on a Raspberry Pi Pico with an ILI9225 TFT display. I soldered the headers, wired the display over SPI, and limited data transfers by redrawing only the regions that change.
 
 ### University projects · Politecnico di Milano
-
-#### [Artificial Neural Networks and Deep Learning](https://github.com/LorenzoGalatea/AN2DL-2024-2025) · Academic year 2024–2025
-
-![Python](https://img.shields.io/badge/Python-326998?style=flat-square)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-B34A08?style=flat-square)
-![Keras](https://img.shields.io/badge/Keras-B91C30?style=flat-square)
-
-**What we built.** Our team of four trained ConvNeXtSmall for [blood cell classification](https://github.com/LorenzoGalatea/AN2DL-2024-2025/blob/main/classification/classification.ipynb) across eight cell types. We also compared U-Net variants for [semantic segmentation of Martian terrain](https://github.com/LorenzoGalatea/AN2DL-2024-2025/tree/main/segmentation), assigning one of five labels to each pixel.
-
-**What I learned.** I compared optimizers to see how they affected training convergence. For the segmentation task, I inspected images and masks to identify and remove outliers before training.
 
 #### [Codex Naturalis](https://github.com/LorenzoGalatea/ing-sw-2024-quattrone-galatea-lamperti-lodetti) · 2024
 
@@ -65,6 +55,16 @@ I built an animated pixel art aquarium on a Raspberry Pi Pico with an ILI9225 TF
 **What I built.** I wrote a C program that finds routes with the fewest legs between highway service stations, given the ranges of the vehicles available. It models station reachability as an implicit graph and stores the stations in a binary search tree.
 
 **What I learned.** Translating a written specification into an algorithm, reasoning about time and memory trade-offs, and checking edge cases such as unreachable destinations and equal-length routes.
+
+#### [Artificial Neural Networks and Deep Learning](https://github.com/LorenzoGalatea/AN2DL-2024-2025) · Academic year 2024–2025
+
+![Python](https://img.shields.io/badge/Python-326998?style=flat-square)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-B34A08?style=flat-square)
+![Keras](https://img.shields.io/badge/Keras-B91C30?style=flat-square)
+
+**What we built.** Our team of four trained ConvNeXtSmall for [blood cell classification](https://github.com/LorenzoGalatea/AN2DL-2024-2025/blob/main/classification/classification.ipynb) across eight cell types. We also built a U-Net with dilated convolutions and channel attention for [semantic segmentation of Martian terrain](https://github.com/LorenzoGalatea/AN2DL-2024-2025/tree/main/segmentation), assigning one of five labels to each pixel.
+
+**What I learned.** I compared optimizers to see how they affected training convergence. For the segmentation task, I inspected images and masks to identify and remove outliers before training.
 
 #### [Memory sequence processor](https://github.com/LorenzoGalatea/vhdl-memory-sequence-processor) · February 2023
 
